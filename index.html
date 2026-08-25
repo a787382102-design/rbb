@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#fff6fa">
+  <title>给仁宝宝的一封小邀请</title>
+  <style>
+    :root{--pink:#ef7197;--rose:#ffedf3;--ink:#3d2931;--muted:#967580}*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;color:var(--ink)}body{min-height:100dvh;overflow-x:hidden;background:radial-gradient(circle at 12% 10%,#ffe0eb 0,transparent 25%),radial-gradient(circle at 91% 85%,#fde1bd 0,transparent 28%),linear-gradient(145deg,#fff9fa,#fff1f5);display:grid;place-items:center;padding:16px}
+    .petals{position:fixed;inset:0;pointer-events:none;overflow:hidden}.petal{position:absolute;top:-8vh;animation:fall var(--t) linear forwards}.shell{position:relative;width:min(100%,450px);min-height:min(680px,calc(100dvh - 32px));border:1px solid #fff;background:#ffffffc9;border-radius:32px;box-shadow:0 22px 60px #c66b872b;overflow:hidden;backdrop-filter:blur(14px)}.progress{display:flex;gap:6px;justify-content:center;padding-top:25px}.dot{width:7px;height:7px;border-radius:99px;background:#f2c8d3;transition:.35s}.dot.on{width:25px;background:var(--pink)}
+    .scene{display:none;min-height:610px;padding:34px 29px 42px;flex-direction:column;align-items:center;justify-content:center;text-align:center;animation:in .45s ease both}.scene.active{display:flex}.stamp{display:grid;place-items:center;width:76px;height:76px;border-radius:25px;background:linear-gradient(135deg,#ffe3ec,#fff2dc);font-size:37px;box-shadow:inset 0 0 0 1px #fff}.eyebrow{margin:19px 0 0;color:#c18495;font-size:12px;letter-spacing:.2em}h1,h2{margin:8px 0 0;font-family:Georgia,"Songti SC",serif;line-height:1.4}h1{font-size:36px}h2{font-size:29px}em{font-style:normal;color:var(--pink)}p{line-height:2;margin:13px 0 0;font-size:16px}.soft{color:var(--muted);font-size:14px}.next,.choice{border:0;font:700 16px/1 "Microsoft YaHei",sans-serif;cursor:pointer;transition:.2s}.next{width:100%;margin-top:30px;padding:16px;border-radius:18px;background:linear-gradient(135deg,#ed7195,#fa9bb8);color:#fff;box-shadow:0 10px 22px #e96b9340}.next:hover,.choice:hover{transform:translateY(-2px) scale(1.02)}.next:active,.choice:active{transform:scale(.96)}.moments{width:100%;margin:22px 0 0;text-align:left}.moment{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px dashed #f3d7df}.moment:last-child{border:0}.moment span{font-size:24px}.moment b,.moment small{display:block}.moment small{color:var(--muted);font-size:12px;margin-top:3px}.choices{display:grid;gap:11px;width:100%;margin-top:26px}.choice{padding:15px;border-radius:17px;background:#fff;color:#a66477;box-shadow:0 6px 17px #ad6c7d19}.choice.yes{background:linear-gradient(135deg,#ed7195,#fa9bb8);color:#fff}.reply{min-height:49px;margin-top:16px;color:#a45b70;font-size:14px;line-height:1.8;opacity:0;transition:.3s}.reply.show{opacity:1}.date-card{width:100%;margin-top:23px;padding:18px;border-radius:21px;background:linear-gradient(135deg,#fff0f5,#fff8eb);text-align:left}.date-card div{padding:7px 0}.date-card b{margin-left:8px}.signature{margin-top:28px;color:#956a76;font-family:Georgia,"Songti SC",serif}.toast{position:absolute;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;white-space:nowrap;max-width:90%;padding:11px 15px;border-radius:14px;background:#5a3f49;color:#fff;font-size:13px;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes fall{to{transform:translate(var(--x),112dvh) rotate(440deg);opacity:.08}}@media(max-height:680px){.shell{min-height:calc(100dvh - 22px)}.scene{min-height:540px;padding-top:25px;padding-bottom:28px}.stamp{width:64px;height:64px;font-size:31px}.eyebrow{margin-top:12px}h1{font-size:31px}p{line-height:1.8}.next{margin-top:20px}}
+  </style>
+</head>
+<body>
+  <div class="petals" id="petals"></div>
+  <main class="shell">
+    <div class="progress"><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+    <section class="scene active" id="s1"><div class="stamp">💌</div><p class="eyebrow">一封认真准备的小邀请</p><h1>Hi，<em>仁宝宝</em> 🌸</h1><p>有一件小事，<br>想用一点点勇气问问你。</p><p class="soft">不着急回答，先把这份心意打开吧。</p><button class="next" data-go="s2">打开看看 ✨</button></section>
+    <section class="scene" id="s2"><div class="stamp">☁️</div><h2>我想和仁宝宝<br>一起做些小事</h2><div class="moments"><div class="moment"><span>🍜</span><div><b>吃一顿喜欢的饭</b><small>不用赶时间，慢慢聊</small></div></div><div class="moment"><span>🌿</span><div><b>去走一段舒服的路</b><small>看风景，也看彼此的心情</small></div></div><div class="moment"><span>☕</span><div><b>找一家小店坐坐</b><small>把平常没说的话，慢慢说完</small></div></div></div><button class="next" data-go="s3">所以，我想问…</button></section>
+    <section class="scene" id="s3"><div class="stamp">🧸</div><p class="eyebrow">心跳正在偷偷加速</p><h2>仁宝宝，<br>愿意和我约一次会吗？</h2><p class="soft">只要轻松、开心，其他都交给我们一起决定。</p><div class="choices"><button class="choice yes" id="yes">❤️ 好呀，我愿意</button><button class="choice" id="think">🤍 让我害羞一下</button></div><div class="reply" id="reply">没关系呀～<br>那我就把这份期待，先放在这里等你。😊</div></section>
+    <section class="scene" id="s4"><div class="stamp">🎉</div><p class="eyebrow">今日最开心的事</p><h1>太好啦，<em>仁宝宝！</em></h1><p>那就把这一次见面，<br>当成一段小小的美好开始。</p><div class="date-card"><div>🗓️ <b>时间：</b>仁宝宝方便的时候</div><div>📍 <b>地点：</b>我们一起挑</div><div>💗 <b>原则：</b>开心第一，舒服第一</div></div><p class="signature">—— 来自一个很期待见到你的人。</p><button class="next" id="copy">复制回复暗号 📋</button></section>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script>
+    const $=s=>document.querySelector(s), scenes=[...document.querySelectorAll('.scene')],dots=[...document.querySelectorAll('.dot')];
+    function go(id){scenes.forEach(x=>x.classList.toggle('active',x.id===id));dots.forEach((x,i)=>x.classList.toggle('on',i===Number(id[1])-1));}
+    document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));
+    $('#yes').onclick=()=>{go('s4');celebrate(90)};
+    $('#think').onclick=()=>{const r=$('#reply');r.classList.add('show');$('#think').textContent='💗 那就答应你吧';$('#think').onclick=()=>{go('s4');celebrate(90)}};
+    function note(t){const x=$('#toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2600)}
+    $('#copy').onclick=async()=>{let t='仁宝宝，什么时候有空？我们一起吃饭散步吧～';try{await navigator.clipboard.writeText(t);note('已复制：约会暗号已准备好 💌')}catch{note(t)}};
+    function celebrate(n){const box=$('#petals'),icons=['💗','🌸','✨','🎀','💛'];for(let i=0;i<n;i++){let e=document.createElement('span');e.className='petal';e.textContent=icons[Math.floor(Math.random()*icons.length)];e.style.left=Math.random()*100+'vw';e.style.fontSize=15+Math.random()*24+'px';e.style.setProperty('--t',2.3+Math.random()*3+'s');e.style.setProperty('--x',-18+Math.random()*36+'vw');box.append(e);setTimeout(()=>e.remove(),5800)}}
+  </script>
+</body>
+</html>
